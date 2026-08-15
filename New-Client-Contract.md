@@ -22,7 +22,7 @@ First we'll define the project scope. Then the timeline for this project and pay
 
 `[EDIT THIS SECTION EACH CONTRACT]`
 
-I will build a custom homepage, up to 5 static pages total, contact forms and provide 2 rounds of revisions. The finished website will be delivered within 3 weeks. Hosting is billed separately.
+I will build a custom homepage, up to 5 static pages total, contact forms and provide 2 rounds of revisions. The finished website will be delivered within 4 weeks. Hosting is billed separately.
 
 The following outlines the goods and services provided to you under this contract:
 
@@ -77,6 +77,8 @@ I will use my best efforts to deliver your website in the time frame specified i
 - During the build, your site is prepared on a pre-launch preview URL (This is a private, test version of your site). When the initial build is complete, we schedule a review call.
 - Following the review call, you will have **two business days** to request revisions. A staging preview URL will be provided so you can view the full website. *This is the first round of revisions*.
 - I will make reasonable efforts to implement the requested revisions within **one business day**
+
+#### Week 4:
 - You will have an additional **one business day** to request small updates to existing pages (e.g., text updates, image swaps). *This is the second round of revisions*
 - I will implement any requested feedback, and at this point the website is considered ready to launch.
 - We schedule a **final launch call** to officially push your website live. If you’re hosting with me, I’ll connect your hosted files to your domain. If you use your own hosting, I will provide a full website export to you.
@@ -97,7 +99,7 @@ During the build process, web hosting is provided while your site is in developm
 The cost for this project is `[EDIT EACH CONTRACT]`
 
 - 50% upfront at contract signing
-- 50% due upon completion of Project Scope (3 weeks later)
+- 50% due upon completion of Project Scope (4 weeks later)
 
 ### Project Abandonment and Restart Fee
 
