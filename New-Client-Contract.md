@@ -62,7 +62,7 @@ I will use my best efforts to deliver your website in the time frame specified i
 
 ### Terms of the project: 
 
-3 weeks from `[EDIT DATES EACH CONTRACT]`. Client acknowledges and agrees that the due date is subject to delay if (1) I do not receive the required materials or documentation in a timely manner or (2) if approvals are delayed by Client or (3) if the Project Scope is changed by Client. Requests that fall outside the Project Scope will be considered additional work and may require a separate estimate and adjustment to the project timeline. Additional work will only begin after the Client has approved the additional cost and scope in writing.
+4 weeks from `[EDIT DATES EACH CONTRACT]`. Client acknowledges and agrees that the due date is subject to delay if (1) I do not receive the required materials or documentation in a timely manner or (2) if approvals are delayed by Client or (3) if the Project Scope is changed by Client. Requests that fall outside the Project Scope will be considered additional work and may require a separate estimate and adjustment to the project timeline. Additional work will only begin after the Client has approved the additional cost and scope in writing.
 
 #### Week 1: 
 - Contact is signed. 50% of the total project cost is due upon signing.
