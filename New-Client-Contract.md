@@ -71,7 +71,7 @@ I will use my best efforts to deliver your website in the time frame specified i
 
 #### Week 2:
 - You finalize your content and send to it me. This includes text, images, and any videos to include on your website.
-- You will be sent Figma link to view a design image of the custom website homepage.
+- You will be sent a Figma link to view a design image of the custom website homepage.
 
 #### Week 3:
 - During the build, your site is prepared on a pre-launch preview URL (This is a private, test version of your site). When the initial build is complete, we schedule a review call.
@@ -119,7 +119,7 @@ It is your sole responsibility to check the accuracy of the written content and 
 
 ### Graphics, Photographs, and Other Media
 
-You will be providing us with graphics, photographs, and other media required for your site. You should supply graphic files in an editable, vector digital format. You should supply photographs in a high-resolution digital format.
+You will provide me with graphics, photographs, and other media required for your site. You should supply graphic files in an editable, vector digital format. You should supply photographs in a high-resolution digital format.
 
 If you choose to buy stock photographs, we can suggest stock libraries. If you’d like us to search for photographs allowed for commercial use or generate graphics for you, I can provide a separate estimate for that.
 
