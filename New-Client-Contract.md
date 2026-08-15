@@ -121,7 +121,7 @@ It is your sole responsibility to check the accuracy of the written content and 
 
 You will provide graphics, photographs, and other media required for your site. You should supply graphic files in an editable, vector digital format. You should supply photographs in a high-resolution digital format.
 
-If you choose to buy stock photographs, we can suggest stock libraries. If you’d like us to search for photographs allowed for commercial use or generate graphics for you, I can provide a separate estimate for that.
+If you choose to buy stock photographs, I can suggest stock libraries. If you’d like me to search for photographs allowed for commercial use or generate graphics for you, I can provide a separate estimate for that.
 
 ### Browser Testing & Responsiveness
 
