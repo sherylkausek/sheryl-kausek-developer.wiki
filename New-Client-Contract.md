@@ -92,7 +92,7 @@ I will use my best efforts to deliver your website in the time frame specified i
 During the build process, web hosting is provided while your site is in development. In order to launch the website, there will need to be web hosting set up after the end of this contract. I offer web hosting for clients via my web hosting contracts with providers. Once your website is complete, you have 2 options for how hosting is handled:
 
 - Option 1: I set up and manage web hosting for your website on a monthly basis (to be invoiced outside of this contract). While acting as your web host, I will monitor your site, update WordPress plugins and themes as necessary, and maintain regular backups of your site.
-- Option 2: I will provide you with an export of the entire WordPress site from our development web hosting and provide no ongoing services.
+- Option 2: I will provide you with an export of the entire WordPress site from my development web hosting and provide no ongoing services.
 
 ## Payment Policy
 
@@ -137,7 +137,7 @@ I do not (and cannot) guarantee improvements to your website’s search engine r
 
 ### Display Of Work
 
-I reserve the right to display all aspects of our creative work, including sketches, work-in-progress designs, and the completed project discussed in this contract in my portfolio and in articles on websites, magazines, and books.
+I reserve the right to display all aspects of my creative work, including sketches, work-in-progress designs, and the completed project discussed in this contract in my portfolio and in articles on websites, magazines, and books.
 
 With your consent, I would love to include a text link at the bottom of the site, indicating that I did the build; I do not require this.
 
