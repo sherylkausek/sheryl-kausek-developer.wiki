@@ -22,7 +22,7 @@ First we'll define the *project scope*. Then the *timeline* for this project and
 
 `[EDIT THIS SECTION EACH CONTRACT]`
 
-I will build a custom homepage, 4 additional pages, contact forms and provide 2 rounds of revisions. From contract signing to launch day, should take 4 weeks.
+I will build a custom homepage, 4 additional pages (such as About, Services, Portfolio/Client Stories/My Work, Contact), contact forms and provide 2 rounds of revisions. From contract signing to launch day, approximately 4 weeks.
 
 The following outlines the goods and services provided to you under this contract:
 
@@ -31,7 +31,7 @@ The following outlines the goods and services provided to you under this contrac
 1. Create a blueprint of your website's menu and pages
 2. Select an existing theme or build a custom Wordpress theme
 3. Set up your official brand styling. Selecting fonts, color palette, and button/layout styles so everything looks consistent across the whole site.
-4. Add behind-the-scenes code to make sure your website looks and works great on all devices (phones, tablets, and computers), fixing any weird visual glitches.
+4. Add behind-the-scenes code to make sure your website looks and works works well across devices (phones, tablets, and computers), fixing any weird visual glitches.
 5. Copy and paste all your text and images into the actual web pages.
 6. Choose, install, and set up the necessary add-on tools for extra features (like contact forms, security, or speed optimization).
 7. Generate and enter metadata for website, pages, and media for SEO. (Add behind-the-scenes titles, descriptions, and image labels so your site shows up better in Google searches.)
@@ -50,6 +50,8 @@ I will use my best efforts to deliver your website in the time frame specified i
 ### Terms of the project: 
 
 4 weeks from `[EDIT DATES EACH CONTRACT]`. Client acknowledges and agrees that the due date is subject to delay if (1) I do not receive the required materials or documentation in a timely manner or (2) if approvals are delayed by Client.
+
+Requests that fall outside the Project Scope are considered additional work. Additional work may require a separate estimate and may change the project timeline. I will not begin additional work until the Client approves the additional cost and scope in writing.
 
 #### Week 1: 
 - Contact is signed. 50% of the total project cost is due upon signing.
@@ -91,13 +93,13 @@ The cost for this project is `[EDIT EACH CONTRACT]`
 
 ### Project Abandonment and Restart Fee
 
-- If the Client fails to provide necessary feedback, assets, or approvals for more than **5** consecutive business days, the project will be placed on hold and subject to rescheduling. To resume work, the Client must pay a non-refundable $250 project reactivation fee, and a new timeline will be established based on my current availability.
+- If the Client fails to provide necessary feedback, assets, or approvals for more than **5** consecutive business days, the project will be placed on hold and subject to rescheduling. To resume work, a $250 project reactivation fee will be due, and a new timeline will be established based on my current availability.
 
 ## Remaining Details
 
 ### WordPress Plugins & Third Party Code
 
-In order to complete everything in the Project Scope, third party plugins or code will be installed onto your site. For a list of third party assets used, please reach out to me. I always make every effort to keep all third-party software, platforms, plugins, and code up to date with the most recent production releases. I also do my best to only use assets that are made by reputable sources and that are regularly maintained.
+In order to complete everything in the Project Scope, third-party plugins or code may be installed on your site. For a list of third-party assets used, please reach out to me. I will make reasonable efforts to keep third-party software, platforms, plugins, and code maintained and up to date. I also do my best to use assets from reputable sources and that are regularly maintained.
 
 ### Text Content
 
