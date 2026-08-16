@@ -54,7 +54,7 @@ I will use my best efforts to deliver your website in the time frame specified i
 Requests that fall outside the Project Scope are considered additional work. Additional work may require a separate estimate and may change the project timeline. I will not begin additional work until the Client approves the additional cost and scope in writing.
 
 #### Week 1: 
-- Contact is signed. 50% of the total project cost is due upon signing.
+- Contract is signed by both parties. 50% of the total project cost is due upon signing.
 - If you don’t already have a domain (the address your site will live on), I’ll walk you through the steps to purchase one.
 - I'll begin planning stage of creating the site, including choosing the color palette
 
