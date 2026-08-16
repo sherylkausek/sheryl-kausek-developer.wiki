@@ -28,8 +28,8 @@ The following outlines the goods and services provided to you under this contrac
 
 ### Build `client_name` website
 
-1. Create a blueprint of your website's menu and pages
-2. Select an existing theme or build a custom Wordpress theme
+1. Create a blueprint of your website's menu and pages.
+2. Select an existing theme or build a custom Wordpress theme.
 3. Set up your official brand styling. Selecting fonts, color palette, and button/layout styles so everything looks consistent across the whole site.
 4. Add behind-the-scenes code to make sure your website looks and works works well across devices (phones, tablets, and computers), fixing any weird visual glitches.
 5. Copy and paste all your text and images into the actual web pages.
@@ -69,7 +69,7 @@ Requests that fall outside the Project Scope are considered additional work. Add
 
 #### Week 4:
 - At the start of week, the test version of the site will be ready to review the feedback applied.
-- You will have an additional **one business day** to request small updates to existing pages (e.g., text updates, image swaps). *This is the second round of revisions*
+- You will have an additional **one business day** to request small updates to existing pages (e.g., text updates, image swaps). *This is the second round of revisions*.
 - I will implement second round feedback, and at this point the website is considered ready to launch.
 - We have a final meeting to hand over the finished site. If you’re hosting your site with me, I’ll connect your hosted files to your domain which will publish the site. If you use your own hosting, I will provide a full website export to you.
 
@@ -93,7 +93,7 @@ The cost for this project is `[EDIT EACH CONTRACT]`
 
 ### Project Abandonment and Restart Fee
 
-- If the Client fails to provide necessary feedback, assets, or approvals for more than **5** consecutive business days, the project will be placed on hold and subject to rescheduling. To resume work, a $250 project reactivation fee will be due, and a new timeline will be established based on my current availability.
+If the Client fails to provide necessary feedback, assets, or approvals for more than **5** consecutive business days, the project will be placed on hold and subject to rescheduling. To resume work, a $250 project reactivation fee will be due, and a new timeline will be established based on my current availability.
 
 ## Remaining Details
 
@@ -117,9 +117,8 @@ If you choose to buy stock photographs, I can suggest stock libraries. If you’
 
 Browser testing no longer means attempting to make a website look the same in browsers of different capabilities or on devices with different size screens. It does mean ensuring that a person’s experience of a design should be appropriate to the capabilities of a browser or device.
 
-**Desktop:** current versions of Chrome, Safari, Firefox and Edge.
-
-**Mobile:** current iOS Safari and Chrome on current iOS.
+- Desktop: current versions of Chrome, Safari, Firefox and Edge.
+- Mobile: current iOS Safari and Chrome on current iOS.
 
 ### Search engine optimization (SEO)
 
